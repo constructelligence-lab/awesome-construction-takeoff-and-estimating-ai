@@ -47,7 +47,7 @@ Applications that measure drawings and price the result. Most of this list's act
 | [BlueprintParser](https://github.com/goodmorningcoffee/BlueprintParser_OS) | Turns drawing sets into CSI-tagged data with OCR, YOLO detection, a viewer, takeoff tools and an LLM chat | Licence is not a standard one, so read it first; built around AWS services, so running it costs money | custom | TypeScript | 2026-11-06 |
 | [Orama](https://github.com/oramaai/orama-core) | Blueprint to cost estimate with CSI codes, material takeoff and labour hours | Created and last pushed on the same day in February 2026, and the README example uses an API key, so check what actually runs locally | MIT | Python | 2026-02-20 |
 | [BinaaCost](https://github.com/Alfrahi/BinaaCost) | Estimating and financial modelling platform with parametric cost libraries, scenarios, versioning and an audit trail | Licence is not a standard one, so read it first; English and Arabic interface | custom | TypeScript | 2026-10-13 |
-| [pdf-takeoff](https://github.com/elstruck/pdf-takeoff) | Simple web tool for measuring distances and areas on PDF drawings, with scale calibration | No licence declared and no commits since December 2024; worth reading as a starting point, not for depending on | none declared | TypeScript | 2024-12-01 |
+| [pdf-takeoff](https://github.com/elstruck/pdf-takeoff) *(no commits in 12+ months)* | Simple web tool for measuring distances and areas on PDF drawings, with scale calibration | No licence declared and no commits since December 2024; worth reading as a starting point, not for depending on | none declared | TypeScript | 2024-12-01 |
 | [pdf2takeoff](https://github.com/ajflow/pdf2takeoff) | Browser takeoff from PDFs, scans and DXF: set the scale, measure, auto-count symbols and export to Excel, with a CLI and an MCP server | Created October 2026; automatic symbol counts still need a human check against the drawing | Apache-2.0 | TypeScript | 2026-10-29 |
 | [BidSheet](https://github.com/Person810/BidSheet) | Estimating for underground utility subcontractors: material catalog, crews, equipment and bid sections | GPL-3.0 and scoped to water, sewer and civil work, so it will not suit general building estimating | GPL-3.0 | TypeScript | 2026-09-23 |
 | [TakeoffBeam](https://github.com/constructionlive/takeoffbeam) | Native desktop app for takeoff and PDF markup that runs AI models locally | Created October 2026; the README calls the app Takeoff Desk while the repository is named TakeoffBeam, and the description points to a download, so check how much of the source you get | Apache-2.0 | Rust | 2026-10-28 |
@@ -62,10 +62,10 @@ Models and datasets for reading plans: walls, rooms, symbols and connectivity. M
 | --- | --- | --- | --- | --- | --- |
 | [CubiCasa5k](https://github.com/CubiCasa/CubiCasa5k) | Dataset of 5,000 annotated floor plans with a multi-task model for walls, rooms and icons | Residential floor plan images, not construction drawing sets; check the licence terms before commercial use | custom | Jupyter Notebook | 2026-11-08 |
 | [Floor-Plan-Detection](https://github.com/rbg-research/Floor-Plan-Detection) | Research notebook on whether super-resolution improves wall, icon and room detection, built on the CubiCasa model | A research notebook, not a pipeline you can drop into a workflow | MIT | Jupyter Notebook | 2026-03-16 |
-| [DeepFloor](https://github.com/whchien/deep-floor-plan-recognition) | Floor plan recognition model with a Django demo, built to feed a fire risk model | GPL-3.0 and no commits since July 2024; built on a 2020 model for residential plans | GPL-3.0 | Python | 2024-07-08 |
+| [DeepFloor](https://github.com/whchien/deep-floor-plan-recognition) *(no commits in 12+ months)* | Floor plan recognition model with a Django demo, built to feed a fire risk model | GPL-3.0 and no commits since July 2024; built on a 2020 model for residential plans | GPL-3.0 | Python | 2024-07-08 |
 | [ConstructDrawingAI](https://github.com/A-SHOJAEI/ConstructDrawingAI) | Reads 2D drawings into structured data: symbol detection, connectivity graphs, quantity takeoff, Q&A and RFI drafts across electrical, architectural and P&ID | Licence is not a standard one; the benchmark figures are the author's own and there is a single push, so treat it as a research release | custom | Python | 2026-07-14 |
 | [MitUNet](https://github.com/aliasstudio/mitunet) | Official code for a Mix-Transformer and U-Net model that segments walls in 2D floor plans | Wall segmentation only, and research code that expects you to bring your own data pipeline | MIT | Jupyter Notebook | 2026-04-08 |
-| [FloorPlanParser](https://github.com/TINY-KE/FloorPlanParser) | Vectorises floor plan images into wall, window and door coordinates | No licence declared and the last commit was in 2022 | none declared | unknown | 2022-04-08 |
+| [FloorPlanParser](https://github.com/TINY-KE/FloorPlanParser) *(no commits in 12+ months)* | Vectorises floor plan images into wall, window and door coordinates | No licence declared and the last commit was in 2022 | none declared | unknown | 2022-04-08 |
 
 ### BIM and model quantities
 
@@ -73,7 +73,7 @@ Pulling quantities out of Revit, IFC and SketchUp models, where the model has al
 
 | Project | What it does in a construction workflow | Caveat | Licence | Language | Last commit |
 | --- | --- | --- | --- | --- | --- |
-| [QuantityTakeoff-Python](https://github.com/datadrivenconstruction/QuantityTakeoff-Python) | Groups elements from Revit and IFC exports with filters and sums the volumes | GPL-3.0 and no commits since December 2023; works on exported CSV rather than on the model itself | GPL-3.0 | Python | 2023-12-18 |
+| [QuantityTakeoff-Python](https://github.com/datadrivenconstruction/QuantityTakeoff-Python) *(no commits in 12+ months)* | Groups elements from Revit and IFC exports with filters and sums the volumes | GPL-3.0 and no commits since December 2023; works on exported CSV rather than on the model itself | GPL-3.0 | Python | 2023-12-18 |
 | [SketchUp MCP](https://github.com/2ez4gcx/sketchup-mcp) | Lets AI assistants work in an open SketchUp model, including takeoffs by tag or material | General SketchUp automation, so takeoff is one feature among many; the model has to be built with usable tags and materials | MIT | JavaScript | 2026-11-23 |
 | [PyCostEstimates](https://github.com/SwanaWJ/pyrevit-CostEstimates.extension) | pyRevit extension that fills in item costs, generates a BOQ and totals it inside Revit | Needs Revit and pyRevit, and quantities are only as good as the model | MIT | Python | 2026-04-06 |
 | [autoconst BOQ from IFC](https://github.com/hamzaabduljabbar/autoconst-claude-boq-from-ifc) | Turns an IFC model into a priced Excel BOQ with HIGH or LOW confidence flags, using your own rate library | Licence is not a standard one, and no rates are included | custom | Python | 2026-08-02 |
@@ -115,9 +115,9 @@ Detecting and counting items such as rebar from site photos.
 
 | Project | What it does in a construction workflow | Caveat | Licence | Language | Last commit |
 | --- | --- | --- | --- | --- | --- |
-| [Rebar_Detection](https://github.com/cristianoc20/Rebar_Detection) | YOLOv3 baseline from a Chinese rebar-counting competition | Trained on 250 competition images, Chinese README and no commits since 2023 | MIT | Python | 2023-03-24 |
-| [RebarCounter-YOLOV9](https://github.com/xinyaoict/RebarCounter-YOLOV9) | Notebook that trains YOLOv9 to detect and count rebar | A tutorial notebook with no licence declared, using a public dataset | none declared | Jupyter Notebook | 2024-06-03 |
-| [RebarCountDataset](https://github.com/linghugoogle/RebarCountDataset) | 250 site images of rebar with YOLO annotations for detection and counting | A small dataset with no licence declared | none declared | unknown | 2025-10-01 |
+| [Rebar_Detection](https://github.com/cristianoc20/Rebar_Detection) *(no commits in 12+ months)* | YOLOv3 baseline from a Chinese rebar-counting competition | Trained on 250 competition images, Chinese README and no commits since 2023 | MIT | Python | 2023-03-24 |
+| [RebarCounter-YOLOV9](https://github.com/xinyaoict/RebarCounter-YOLOV9) *(no commits in 12+ months)* | Notebook that trains YOLOv9 to detect and count rebar | A tutorial notebook with no licence declared, using a public dataset | none declared | Jupyter Notebook | 2024-06-03 |
+| [RebarCountDataset](https://github.com/linghugoogle/RebarCountDataset) *(no commits in 12+ months)* | 250 site images of rebar with YOLO annotations for detection and counting | A small dataset with no licence declared | none declared | unknown | 2025-10-01 |
 
 ### Benchmarks and practice
 

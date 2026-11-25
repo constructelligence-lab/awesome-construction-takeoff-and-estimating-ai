@@ -1,6 +1,6 @@
 {
   "generated_on": "2026-11-25",
-  "generated_at": "2026-11-25T14:10:41+00:00",
+  "generated_at": "2026-11-25T18:37:21+00:00",
   "entries": [
     {
       "name": "OpenConstructionERP",
@@ -15,7 +15,7 @@
       "language": "TypeScript",
       "last_commit": "2026-11-25",
       "created": "2026-04-02",
-      "stars": 1495,
+      "stars": 1496,
       "archived": false,
       "description": "Open-source construction ERP - BOQ, PDF/CAD/BIM takeoff, AI cost matching, 293 guided cases. 120,000+ priced positions, 44 languages, 190+ modules, cost data for 40+ markets. AGPL-3.0. pip install openconstructionerp",
       "html_url": "https://github.com/datadrivenconstruction/OpenConstructionERP"

@@ -123,6 +123,13 @@ def collect(rows: list[dict[str, str]], auth: str | None) -> tuple[list[dict], l
     return verified, missing
 
 
+def is_stale(last_commit: str, today: str) -> bool:
+    try:
+        return (date.fromisoformat(today) - date.fromisoformat(last_commit)).days > 365
+    except ValueError:
+        return False
+
+
 def render(entries: list[dict], missing: list[dict], generated_on: str) -> str:
     out: list[str] = []
     verified = [e for e in entries if e["status"] == "verified"]
@@ -148,6 +155,8 @@ def render(entries: list[dict], missing: list[dict], generated_on: str) -> str:
             name = f"[{entry['name']}]({entry['url']})"
             if entry.get("archived"):
                 name += " *(archived)*"
+            elif is_stale(entry.get("last_commit", ""), generated_on):
+                name += " *(no commits in 12+ months)*"
             out.append(
                 "| {name} | {what} | {caveat} | {licence} | {language} | {last} |".format(
                     name=name,
