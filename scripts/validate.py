@@ -24,6 +24,7 @@ SOURCES = ROOT / "sources" / "tools.csv"
 INDEX = ROOT / "index" / "tools.json"
 
 REQUIRED_COLUMNS = ["name", "kind", "url", "category", "what_it_does", "caveat"]
+ALL_COLUMNS = REQUIRED_COLUMNS + ["licence_note"]
 REQUIRED_FILES = [
     "README.md",
     "sources/tools.csv",
@@ -50,7 +51,7 @@ def check_sources() -> list[dict[str, str]]:
         header = handle.seek(0) or None  # noqa: F841  (seek keeps the reader honest about the file)
     with SOURCES.open(newline="", encoding="utf-8") as handle:
         first_line = handle.readline().strip().split(",")
-    if first_line != REQUIRED_COLUMNS:
+    if first_line not in (REQUIRED_COLUMNS, ALL_COLUMNS):
         errors.append(f"sources/tools.csv: header is {first_line}, expected {REQUIRED_COLUMNS}")
 
     names: set[str] = set()

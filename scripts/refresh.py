@@ -110,7 +110,7 @@ def collect(rows: list[dict[str, str]], auth: str | None) -> tuple[list[dict], l
         entry.update(
             status="verified",
             full_name=data["full_name"],
-            licence=licence.replace("NOASSERTION", "custom"),
+            licence=(row.get("licence_note") or "").strip() if licence == "NOASSERTION" and (row.get("licence_note") or "").strip() else licence.replace("NOASSERTION", "custom"),
             language=data.get("language") or "unknown",
             last_commit=(data.get("pushed_at") or "")[:10],
             created=(data.get("created_at") or "")[:10],
@@ -222,6 +222,14 @@ def main(argv: list[str] | None = None) -> int:
     print(f"verified {verified_count}/{len(rows)} entries")
     for entry in missing:
         print(f"  MISSING: {entry['name']} -> {entry['url']} ({entry['status']})")
+
+    transient = [e for e in missing if e["status"] in ("error 0", "error 403", "error 429")]
+    if transient:
+        print(
+            f"ABORT: {len(transient)} request(s) were rate limited or unreachable ({transient[0]['status']}); "
+            "nothing was written so the last good index stays in place. Set GITHUB_TOKEN and re-run."
+        )
+        return 2
 
     INDEX.parent.mkdir(parents=True, exist_ok=True)
     INDEX.write_text(

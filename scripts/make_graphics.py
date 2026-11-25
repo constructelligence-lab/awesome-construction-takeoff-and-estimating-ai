@@ -170,7 +170,7 @@ CATS = [  # (index name, display name, colour key)
     ("Counting from photos", "Counting from photos", "orange"),
     ("Benchmarks and practice", "Benchmarks and practice", "pink"),
 ]
-PERMISSIVE = ("MIT", "APACHE", "BSD", "ISC", "UNLICENSE", "0BSD", "CC0", "ZLIB", "BSL")
+PERMISSIVE = ("MIT", "APACHE", "BSD", "ISC", "UNLICENSE", "0BSD", "CC0", "ZLIB", "BSL", "CC-BY", "CC BY")
 WEAK = ("LGPL", "MPL", "EPL", "CDDL")
 
 
@@ -178,6 +178,10 @@ WEAK = ("LGPL", "MPL", "EPL", "CDDL")
 
 def licence_class(lic: str) -> str:
     u = (lic or "").upper()
+    if "TRUNCATED" in u:
+        return "Custom or unrecognised"
+    if "NONCOMMERCIAL" in u or "NON-COMMERCIAL" in u or "-NC" in u or "NO RESALE" in u:
+        return "Non-commercial or restricted"
     if u.startswith(("AGPL", "GPL")) or u.startswith("GPL"):
         return "Strong copyleft"
     if any(u.startswith(p) for p in WEAK):
@@ -222,7 +226,7 @@ def make_map(theme, entries, date):
     w = W - 2 * x0
     c.card(x, y, w, th, 20)
     cls = collections.Counter(licence_class(e.get("licence", "")) for e in verified)
-    order = [("Permissive", "green"), ("Weak copyleft", "blue"), ("Strong copyleft", "orange"), ("Custom or unrecognised", "faint")]
+    order = [("Permissive", "green"), ("Weak copyleft", "blue"), ("Strong copyleft", "orange"), ("Non-commercial or restricted", "red"), ("Custom or unrecognised", "faint")]
     total = sum(cls.values()) or 1
     c.text(x + 24, y + 38, "Licences", 16, 600)
     c.text(x + w - 24, y + 38, "permissive licences are the easiest to build a product on", 13, 400, t["sub"], "end")
