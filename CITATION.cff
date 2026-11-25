@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: If you use or adapt this work, please cite it as below.
+type: software
+title: "Awesome construction takeoff and estimating AI"
+abstract: "A curated list of open source takeoff, estimating, bill of quantities and construction AI projects, verified against the GitHub API with an honest caveat per entry."
+authors:
+  - name: Constructelligence
+    website: https://constructelligence.co
+repository-code: https://github.com/constructelligence-lab/awesome-construction-takeoff-and-estimating-ai
+url: https://constructelligence.co
+license: CC-BY-4.0
+date-released: 2026-11-25
+keywords:
+  - "construction"
+  - "quantity takeoff"
+  - "estimating"
+  - "bill of quantities"
+  - "AI"
+  - "MCP"
+  - "curated list"
