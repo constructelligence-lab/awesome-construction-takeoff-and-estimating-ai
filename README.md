@@ -33,7 +33,7 @@ of it has no licence at all.
   an estimator has checked them.
 
 <!-- begin:index -->
-*44 projects checked against the GitHub API on 2026-12-14. Licence, language, last commit and archived status are read from the API, not typed by hand.*
+*44 projects checked against the GitHub API on 2026-12-15. Licence, language, last commit and archived status are read from the API, not typed by hand.*
 
 ### Takeoff and estimating platforms
 
@@ -41,7 +41,7 @@ Applications that measure drawings and price the result. Most of this list's act
 
 | Project | What it does in a construction workflow | Caveat | Licence | Language | Last commit |
 | --- | --- | --- | --- | --- | --- |
-| [OpenConstructionERP](https://github.com/datadrivenconstruction/OpenConstructionERP) | Self-hosted construction ERP with BOQ, PDF, CAD and BIM takeoff, AI cost matching, 4D scheduling and 5D cost | AGPL-3.0, so offering it as a hosted service carries obligations; created April 2026, and its size claims are the project's own, so test it on your own drawings | AGPL-3.0 | TypeScript | 2026-12-14 |
+| [OpenConstructionERP](https://github.com/datadrivenconstruction/OpenConstructionERP) | Self-hosted construction ERP with BOQ, PDF, CAD and BIM takeoff, AI cost matching, 4D scheduling and 5D cost | AGPL-3.0, so offering it as a hosted service carries obligations; created April 2026, and its size claims are the project's own, so test it on your own drawings | AGPL-3.0 | TypeScript | 2026-12-15 |
 | [Bidwright](https://github.com/braedonsaunders/bidwright) | Estimating platform that covers bid intake, drawing and model takeoff, pricing, review and quotes, with an AI agent on top | AGPL-3.0, created March 2026 and moving fast; a full platform you host yourself, not a library | AGPL-3.0 | TypeScript | 2026-11-03 |
 | [TakeoffCraft](https://github.com/getcadcraft/takeoffcraft) | Calibrated linear, area and count takeoff from PDF plans, with assemblies and cost columns that export | Created October 2026 and pre-1.0; the repository holds web and native app source, while the team also runs a hosted version | Apache-2.0 | JavaScript | 2026-12-13 |
 | [BlueprintParser](https://github.com/goodmorningcoffee/BlueprintParser_OS) | Turns drawing sets into CSI-tagged data with OCR, YOLO detection, a viewer, takeoff tools and an LLM chat | Non-commercial licence: using it to power a commercial service needs the author's permission, and it is built around AWS services, so running it costs money | Non-commercial, source-available | TypeScript | 2026-11-06 |

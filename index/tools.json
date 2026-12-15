@@ -1,6 +1,6 @@
 {
-  "generated_on": "2026-12-14",
-  "generated_at": "2026-12-14T15:28:27+00:00",
+  "generated_on": "2026-12-15",
+  "generated_at": "2026-12-15T00:44:49+00:00",
   "entries": [
     {
       "name": "OpenConstructionERP",
@@ -14,9 +14,9 @@
       "full_name": "datadrivenconstruction/OpenConstructionERP",
       "licence": "AGPL-3.0",
       "language": "TypeScript",
-      "last_commit": "2026-12-14",
+      "last_commit": "2026-12-15",
       "created": "2026-04-02",
-      "stars": 1649,
+      "stars": 1651,
       "archived": false,
       "description": "Open-source construction ERP - BOQ, PDF/CAD/BIM takeoff, AI cost matching, 293 guided cases. 120,000+ priced positions, 44 languages, 190+ modules, cost data for 40+ markets. AGPL-3.0. pip install openconstructionerp",
       "html_url": "https://github.com/datadrivenconstruction/OpenConstructionERP"
@@ -54,7 +54,7 @@
       "language": "JavaScript",
       "last_commit": "2026-12-13",
       "created": "2026-10-13",
-      "stars": 30,
+      "stars": 31,
       "archived": false,
       "description": "TakeoffCraft: Quantity takeoff & estimating. Calibrated linear, area and count takeoff from PDF plans, with assemblies, cost columns and quantities that export.",
       "html_url": "https://github.com/getcadcraft/takeoffcraft"
@@ -586,7 +586,7 @@
       "language": "Python",
       "last_commit": "2026-12-09",
       "created": "2026-09-25",
-      "stars": 35,
+      "stars": 37,
       "archived": false,
       "description": "46 installable agent skills for construction: estimating, architecture, rendering, engineering, scheduling, site, safety, commercial and BD. Claude Code plugin, plain SKILL.md, CC BY 4.0.",
       "html_url": "https://github.com/constructelligence-lab/construction-agent-skills"
@@ -624,7 +624,7 @@
       "language": "Python",
       "last_commit": "2026-12-09",
       "created": "2026-09-24",
-      "stars": 11,
+      "stars": 12,
       "archived": false,
       "description": "Prompts for ChatGPT, Claude and Gemini written for construction work: estimating, architecture, rendering, engineering, scheduling, site, safety, commercial and BD.",
       "html_url": "https://github.com/constructelligence-lab/construction-prompts"
